@@ -1,6 +1,6 @@
 # Gradiva
 
-  - Batagelj V [Nekaj malega o kvazikolobarjih](1970-Batagelj-Nekaj malega o kvazikolobarjih.pdf), 1970
+  - Batagelj V [Nekaj malega o kvazikolobarjih](./1970-Batagelj-Nekaj malega o kvazikolobarjih.pdf), 1970
   - Batagelj V [Praktikum: Najkrajše poti](1971-Batagelj-Praktikum_Najkrajše poti.pdf), 1971
   - Linzell J [Network analysis](1974-Linzell-Network analysis.pdf), 1974
   - Batagelj V [Some mathematics of network analysis](1991-Batagelj-Some mathematics of network analysis.pdf), 1991
