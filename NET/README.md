@@ -1,3 +1,3 @@
 # Analiza omrežij
 
-  * [Gradiva](./Docs/README.md)
+  * [Gradiva](./docs/README.md)
