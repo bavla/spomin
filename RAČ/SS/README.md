@@ -16,7 +16,9 @@
    * **1393. sredin seminar**: Emil Hudomalj. Računalništvo na medicini, 2. del. [MP4](http://gofile.me/6O0mt/uVeP1u7jt), [PDF](http://gofile.me/6O0mt/PJnr5QvXI) (1392+3)
    * **1394. sredin seminar**: Tomaž Pisanski. ZX Spectrum in logo – z umetno inteligenco, 1.del. [MP4](http://gofile.me/6O0mt/7UloEO8Xn), [PDF](http://gofile.me/6O0mt/69VedXNQt) 
    * **1396. sredin seminar**: Tomaž Pisanski. ZX Spectrum in logo – z umetno inteligenco, 2.del. [MP4](http://gofile.me/6O0mt/TcnnihO0l), [PDF](http://gofile.me/6O0mt/EPj0TBnQa) 
-
+   * **1391. sredin seminar**: Računalništvo v devetdesetih, 4. del. [MP4](http://gofile.me/6O0mt/8t10zUjZw), [PDF](http://gofile.me/6O0mt/EHY6IG7X1) (1387+0+1+7)
+   * **Mesec znanosti 2026**: Vladimir Batagelj. Moja spogledovanja z analizo podatkov. [MP4](), [PDF]()
+  
     
           
   
