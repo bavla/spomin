@@ -3,6 +3,7 @@
 Mednarodna konferenca Metodologija in statistika, Hotel Bor in Grad Hrib, Preddvor; od 2001 Ljubljana
 
 | kraj | datum | vabljeni |
+| :--- | :--- | :--- |
 | P | 16-18.9.96 | Lynne Billard, Edwin Diday, Gerhard Fischer |
 | P | 15-17.9.97 | Michael Greenacre, Karl Joreskog, Michael Schemper |
 | P | 7- 9.9.98 | Willem Heiser, James Lepkowski, John O'Quigley | 
