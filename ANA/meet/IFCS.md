@@ -1,0 +1,4 @@
+# IFCS
+
+| Conference | Year | Location |
+| :--- | :--- | :--- |
