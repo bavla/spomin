@@ -60,6 +60,7 @@ The [Simmel Award](https://www.insna.org/simmel-award) is given annually to the 
 
 Georg Simmel (1858-1918) was a German sociologist whose studies pioneered the concept of social structure. He was a key precursor of social network analysis. His most famous works today are "The Philosophy of Money", "The Stranger", "The Web of Group Affiliation" and "The Metropolis and Mental Life".
 
+[William D. Richards, Jr. Software Award](https://www.insna.org/richards-awards)
 
 ## Viszards
 
