@@ -1,0 +1,4 @@
+# SGT
+
+| Conference | Year | Location |
+| :--- | :--- | :--- |
