@@ -14,4 +14,10 @@
 | 10 | 2006  | July 26–29            | Ljubljana, Slovenia 	 |
 | 9  | 2004  | July 15–18            | Chicago, USA 		 |
 | 8  | 2002  | July 16–19            | Krakow, Poland 	 |
-     
+| 7  | 2000 |  | Namur, Belgium  |
+| 6  | 1998 |  | Rome, Italy  |
+| 5  | 1996 |  | Kobe, Japan  |
+| 4  | 1993 |  | Paris, France  |
+| 3  | 1991 |  | Edinburgh, Scotland  |
+| 2  | 1989 |  | Charlottesville | USA  |
+| 1  | 1987 |  | Aachen, Germany  |           
