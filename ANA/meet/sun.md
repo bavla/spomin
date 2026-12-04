@@ -54,3 +54,16 @@ Here is a list of the INSNA Sunbelt Conferences with their year and location, co
 | XLVI | 2026 | Daytona Beach, USA  |
 
 **Note:** The 2020 conference was originally planned for Paris but was held virtually due to the COVID-19 pandemic . There is no official record for a 2021 conference in the INSNA archives.
+
+| Year | Location | Topic |
+| :--- | :--- | :--- |
+| 2002 |  New Orleans |  Reuters terror news network |
+| 2003 | Cancún | The Summer Joker |
+| 2004 | Portorož | The players market of the football World Championship 2002 |
+| 2005 | Redondo Beach | KEDS (The Kansas Event Data System) |
+| 2006 | Vancouver | Internet Movie Database (IMDb) |.
+| 2007 | Corfu Island | Wikipedia |
+| 2008 | St. Pete Beach | Networks from Web of Science |
+| 2009 | San Diego | BibSonomy |
+| 2010 | Riva del Garda | Music social networks (last.fm) |
+| 2011 | St. Pete Beach | Flight Networks |
