@@ -11,9 +11,9 @@ EUSN Conference History
 | 3rd	| 2017	|| Mainz, Germany (Johannes Gutenberg University) |
 | 4th	| 2019	||Zurich, Switzerland (ETH Zurich) |
 | 5th	| 2021	|| ~~Naples, Italy~~ → Held online (originally planned for University of Naples Federico II) |
-| 6th	| 2022	| London, United Kingdom (University of Greenwich, with online participation) |
-| 7th	| 2023	| Ljubljana, Slovenia (University of Ljubljana) |
-| 8th	| 2026	| Norrköping, Sweden (Linköping University) |
+| 6th	| 2022	|| London, United Kingdom (University of Greenwich, with online participation) |
+| 7th	| 2023	|| Ljubljana, Slovenia (University of Ljubljana) |
+| 8th	| 2026	|| Norrköping, Sweden (Linköping University) |
 
 Notes:
 
