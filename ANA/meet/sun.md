@@ -55,6 +55,8 @@ Here is a list of the INSNA Sunbelt Conferences with their year and location, co
 
 **Note:** The 2020 conference was originally planned for Paris but was held virtually due to the COVID-19 pandemic . There is no official record for a 2021 conference in the INSNA archives.
 
+## Viszards
+
 | Year | Location | Topic |
 | :--- | :--- | :--- |
 | 2002 |  New Orleans |  Reuters terror news network |
