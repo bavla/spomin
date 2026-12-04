@@ -56,7 +56,7 @@ Here is a list of the INSNA Sunbelt Conferences with their year and location, co
 
 **Note:** The 2020 conference was originally planned for Paris but was held virtually due to the COVID-19 pandemic . There is no official record for a 2021 conference in the INSNA archives.
 
-The Simmel Award is given annually to the keynote speaker at the Sunbelt Social Networks Conference. The recipient is selected by the conference hosts in consultation with INSNA's Board of Directors. Expenses to attend the conference are part of the award. The award is named in honor of Georg Simmel.
+The [Simmel Award](https://www.insna.org/simmel-award) is given annually to the keynote speaker at the Sunbelt Social Networks Conference. The recipient is selected by the conference hosts in consultation with INSNA's Board of Directors. Expenses to attend the conference are part of the award. The award is named in honor of Georg Simmel.
 
 Georg Simmel (1858-1918) was a German sociologist whose studies pioneered the concept of social structure. He was a key precursor of social network analysis. His most famous works today are "The Philosophy of Money", "The Stranger", "The Web of Group Affiliation" and "The Metropolis and Mental Life".
 
