@@ -1,5 +1,5 @@
 # Srečanja
-  * [AS](.-AS.md)
+  * [AS](./AS.md)
   * [Sunbelt](./sun.md)
   * [SDA](./SDA.md)
   * [YSM](./YSM.md)
