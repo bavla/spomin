@@ -1,6 +1,8 @@
 # YSM 
 
-YSM History
+## YSM History
+
+Herwig Friedl, Peter Filzmoser
 
 It was in Summer 1995, when Anuška Ferligoj (University of Ljubjjana, Slovenia), Mushtaq Hussain (Joanneum Research Institute of Applied Statistics, Graz, Austria), and Herwig Friedl (Technical University Graz, Austria) again met at their favorite Statistics Conference (held in Preddvor/Slovenia). When chating about the situation of their students, the idea of establishing a joint meeting of young statisticians soon was born. The meetings main intention was (and still is) to bring together students as well as younger Faculty members from Ljubljana and Graz in order to deepen the relationships between both Statistics Departments and to offer their students a somewhat international platform within a very friendly atmosphere to present their work by official talks in English. They decided to invite some of their best students as speakers and some others building the audience.
 
@@ -14,7 +16,7 @@ We, the organizers, are very proud of the steady continuation of our first main 
 
  
 
-Authors: Herwig Friedl, Peter Filzmoser
+
 
 The list of Young Statisticians Meetings 1996-2026
 1st YSM (1996) - Bleiburg, Austria	                	16th YSM (2011) - Rijeka, Croatia
