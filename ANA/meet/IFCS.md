@@ -1,4 +1,6 @@
-# IFCS
+# IFCS - International Federation of Classification Societies
+
+https://ifcs.boku.ac.at/
 
 | Conference | Year | Date | Location |
 | :--- | :--- | :--- | :--- |
